@@ -40,9 +40,25 @@ Exemples de demandes :
 /plugin install nestor --marketplace 2j7z9n762d-byte/nestor
 ```
 
+Puis activez la mise à jour automatique (section suivante).
+
 ## Mise à jour
 
-Les mises à jour ne sont pas automatiques pour cette marketplace. Dans Claude Code : `/plugin`, onglet **Marketplaces**, choisir `razmo`, puis **Update marketplace** (ou activer la mise à jour automatique au même endroit). Depuis le terminal : `claude plugin update nestor@razmo`.
+**Activez la mise à jour automatique dès l'installation** : c'est le seul moyen de recevoir les nouvelles versions de Nestor sans y penser. Pour ce catalogue, elle n'est pas activée par défaut, et elle ne peut pas l'être de notre côté.
+
+**Dans Claude Code**, une seule fois :
+
+1. Tapez `/plugin`.
+2. Ouvrez l'onglet **Marketplaces** et choisissez `razmo`.
+3. Activez la mise à jour automatique.
+
+Les nouvelles versions arrivent alors au démarrage de Claude Code. Pour les charger dans une session déjà ouverte : `/reload-plugins`.
+
+**Mettre à jour tout de suite** : même endroit, **Update marketplace**, ou dans le terminal `claude plugin update nestor@razmo`.
+
+**Dans Claude (claude.ai et application de bureau)** : les catalogues ajoutés depuis claude.ai se mettent à jour automatiquement.
+
+**Si vous avez téléchargé Nestor à la main** (fichier .skill ou copie du dépôt), il ne se met jamais à jour seul : retéléchargez-le à chaque nouvelle version (voir « Versions » plus bas).
 
 ## Fiche projet
 
