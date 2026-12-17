@@ -178,7 +178,7 @@ Une archive trouvée dans le dossier est décompressée chez l'utilisateur, pour
 1. Il faut l'accès en écriture au dossier (`device_request_folder_access`, une seule demande). S'il le refuse, passer au secours (point 5).
 2. Dans `device_bash`, depuis le dossier : envoyer `scripts/extract_zip.py` par un heredoc (`python3 - 'lot.zip' <<'EOF' … EOF`). Le script crée `lot/` à côté de l'archive (ou `lot 2`…), n'extrait que les PDF, EPUB, TXT et MD, n'écrase rien et refuse les chemins piégés. Sans Python sur l'ordinateur : `unzip -n lot.zip '*.pdf' '*.epub' '*.txt' '*.md' -x '__MACOSX/*' -d lot`.
 3. Ranger l'archive : `mkdir -p _à_supprimer && mv -n lot.zip _à_supprimer/`. Ne jamais la supprimer : l'utilisateur vide ce dossier lui-même. Les dossiers commençant par « _ » ne sont pas indexés.
-4. Proposer de renommer les fichiers extraits (section suivante), puis mettre l'index à jour.
+4. Renommer les fichiers extraits (section suivante), puis mettre l'index à jour.
 5. Secours, sans accès en écriture : `build_index.py` lit les .zip directement. Les fichiers apparaissent alors sous la forme `lot.zip!/sous-dossier/fichier.pdf` ; pour lire une page, `unzip -p lot.zip 'sous-dossier/fichier.pdf' > /tmp/f.pdf`. Une archive déjà décompressée dans un dossier de même nom est ignorée, pour ne pas compter les fichiers deux fois.
 
 ## Renommer les fichiers
