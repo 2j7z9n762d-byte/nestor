@@ -66,7 +66,7 @@ Ce qui est propre à chaque projet (chemin du dossier, style des références, v
 
 ## Ce qu'il faut savoir
 
-- **Accès à vos fichiers** : Nestor lit votre dossier de sources depuis l'application de bureau Claude, avec un dossier connecté (« Ajouter un dossier »). Il ne renomme, ne décompresse et ne range rien sans votre accord.
+- **Accès à vos fichiers** : Nestor lit votre dossier de sources depuis l'application de bureau Claude, avec un dossier connecté (« Ajouter un dossier »). Il renomme les nouveaux fichiers selon la forme « Auteur - Titre court - année » et vous le signale après coup ; il ne décompresse, ne supprime et ne renomme un fichier ancien qu'avec votre accord.
 - **Confidentialité** : la fiche projet et l'index restent dans votre dossier, sur votre ordinateur. Pour un travail de terrain, indiquez dans la fiche projet ce qui doit rester anonyme.
 - **Nestor ne remplace pas la lecture** : une citation qu'il ne retrouve pas dans vos sources est signalée « à vérifier », jamais présentée comme sûre.
 
