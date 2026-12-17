@@ -1,6 +1,6 @@
 {
   "name": "nestor",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Écrire et vérifier un mémoire, un essai ou tout travail sourcé à partir de son dossier de sources (PDF, EPUB, TXT, ZIP) : citations retrouvées avec leur page, code couleur, fiches de lecture, angles morts et sources manquantes.",
   "keywords": [
     "mémoire",

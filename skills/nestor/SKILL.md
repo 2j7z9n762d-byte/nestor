@@ -116,6 +116,7 @@ Chaque ajout au document suit ce code tout de suite, sans attendre qu'on le dema
    Les fiches sont rangées par thème à la fin du document de travail, pour que chaque référence en vert puisse renvoyer à la sienne par un lien.
 9. **Anonymat**, quand la fiche projet le demande (travail de terrain, entretiens) : aucune information qui identifie une personne, un lieu ou une structure, même indirectement (« la seule personne qui occupe ce poste »).
 10. **Les suggestions d'abord.** Une modification du fond du texte de l'utilisateur passe par une suggestion qu'il valide ; les couleurs et les liens s'appliquent une fois la suggestion acceptée.
+11. **Améliorer les petites modifications.** Quand l'utilisateur fait ou propose une petite modification de son texte, vérifier la formulation ; si une autre est plus claire, plus juste ou plus courte, la proposer en suggestion, avec la raison en une ligne. Garder la sienne quand elle est déjà bonne, et le dire.
 
 ## Utiliser l'index
 
